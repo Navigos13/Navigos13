@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @Navigos13
+- 👋 Hi, I’m Nav Rai, a data nerd
 - 👀 I’m interested in ... honing my coding skills
-- 🌱 I’m currently learning ... data structures in python
-- 💞️ I’m looking to collaborate on ... web development projects
+- 🌱 I’m currently learning ... data engineering concepts
+- 💞️ I’m looking to collaborate on ... data engineering/analysis projects
 - 📫 How to reach me ...on my email-navrai13772@gmail.com
 
 <!---
