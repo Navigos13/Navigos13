@@ -16,7 +16,7 @@
 
 ## About
 
-I’m a data-minded engineer who enjoys turning complex datasets into clear, useful insights. My experience spans QA and system testing in banking, SQL-based validation and root-cause analysis, and independent analytics projects built with Python, PostgreSQL, BigQuery and Power BI.
+I’m a data-minded engineer who enjoys turning complex datasets into clear, useful insights. My experience spans QA and system testing in banking, SQL-based validation and root-cause analysis, and independent analytics projects built with Python, PostgreSQL and Power BI.
 
 I’m currently growing toward **Data Analyst and Data Engineer** roles, with a practical focus on reliable pipelines, sound analysis and clear communication.
 
@@ -24,14 +24,14 @@ I’m currently growing toward **Data Analyst and Data Engineer** roles, with a 
 
 | Project | What I built | Stack |
 | --- | --- | --- |
-| [F1 Analytics](https://github.com/Navigos13/F1-Analytics) | An end-to-end study of race performance, constructors, circuits, reliability and strategy across 2010–2025. Profiled 248,961 records from 47 datasets, loaded 156,167 records into PostgreSQL, and completed SQL, Python statistical and BigQuery analysis. | Python · PostgreSQL · BigQuery · SQL · Power BI |
+| [F1 Analytics](https://github.com/Navigos13/F1-Analytics) | An end-to-end study of race performance, constructors, circuits, reliability and strategy across 2010–2025. Profiled 248,961 records from 47 datasets, loaded 156,167 records, answered 10 business questions in PostgreSQL, and completed Python statistical analysis. Power BI dashboard in progress. | Python · PostgreSQL · SQL · Power BI |
 | [Data Pipeline Project](https://github.com/Navigos13/Data_Pipeline_Project) | A DuckDB warehouse with dimensional modelling, analytical marts and repeatable upsert-based loads. | DuckDB · SQL · Python |
 | [Data Nerd](https://github.com/Navigos13/DataNerd) | SQL analysis of a dataset with more than nine million records to explore data roles, skills and compensation patterns. | PostgreSQL · SQL |
 | [HAIRPIN](https://github.com/Navigos13/HAIRPIN) | A fictional motorsport strategy simulator combining race decisions, tyre strategy and interactive gameplay. | Web · Game development |
 
 ## Skills I use
 
-**Data:** SQL, PostgreSQL, DuckDB, BigQuery, Python, Pandas, NumPy  
+**Data:** SQL, PostgreSQL, DuckDB, Python, Pandas, NumPy  
 **Analytics:** data validation, exploratory analysis, statistical analysis, reconciliation, root-cause analysis  
 **Tools:** Power BI, Excel, Git, GitHub, Jupyter, Postman  
 **Engineering:** ETL, dimensional modelling, testing, API and integration validation
